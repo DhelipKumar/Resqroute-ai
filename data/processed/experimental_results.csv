@@ -1,0 +1,46 @@
+trial_id,scenario_key,scenario_name,method_key,method_name,distance_meters,predicted_eta_seconds,actual_journey_time_seconds,eta_error_seconds,average_speed_kmh,reroutes_count,congestion_encountered
+1,normal_traffic,Normal Traffic,shortest_distance,Shortest Distance,762.37,1777.77,1829.33,51.56,1.5,0,Low
+1,normal_traffic,Normal Traffic,current_traffic,Current Traffic,762.37,1777.77,1777.06,0.71,1.5,0,Low
+1,normal_traffic,Normal Traffic,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,823.2,16.8,36.7,0,Predictive Clear
+2,normal_traffic,Normal Traffic,shortest_distance,Shortest Distance,762.37,1777.77,1866.66,88.89,1.5,0,Low
+2,normal_traffic,Normal Traffic,current_traffic,Current Traffic,762.37,1777.77,1813.33,35.56,1.5,0,Low
+2,normal_traffic,Normal Traffic,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,840.0,0.0,36.0,0,Predictive Clear
+3,normal_traffic,Normal Traffic,shortest_distance,Shortest Distance,762.37,1777.77,1903.99,126.22,1.4,0,Low
+3,normal_traffic,Normal Traffic,current_traffic,Current Traffic,762.37,1777.77,1849.59,71.82,1.5,0,Low
+3,normal_traffic,Normal Traffic,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,856.8,16.8,35.3,0,Predictive Clear
+1,peak_traffic,Peak Traffic,shortest_distance,Shortest Distance,762.37,1777.77,2351.99,574.22,1.2,0,Severe
+1,peak_traffic,Peak Traffic,current_traffic,Current Traffic,762.37,1777.77,1777.06,0.71,1.5,0,Low
+1,peak_traffic,Peak Traffic,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,823.2,16.8,36.7,0,Predictive Clear
+2,peak_traffic,Peak Traffic,shortest_distance,Shortest Distance,762.37,1777.77,2399.99,622.22,1.1,0,Severe
+2,peak_traffic,Peak Traffic,current_traffic,Current Traffic,762.37,1777.77,1813.33,35.56,1.5,0,Low
+2,peak_traffic,Peak Traffic,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,840.0,0.0,36.0,0,Predictive Clear
+3,peak_traffic,Peak Traffic,shortest_distance,Shortest Distance,762.37,1777.77,2447.99,670.22,1.1,0,Severe
+3,peak_traffic,Peak Traffic,current_traffic,Current Traffic,762.37,1777.77,1849.59,71.82,1.5,0,Low
+3,peak_traffic,Peak Traffic,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,856.8,16.8,35.3,0,Predictive Clear
+1,increasing_congestion,Increasing Congestion,shortest_distance,Shortest Distance,762.37,1777.77,1829.33,51.56,1.5,0,Low
+1,increasing_congestion,Increasing Congestion,current_traffic,Current Traffic,762.37,1777.77,1777.06,0.71,1.5,0,Low
+1,increasing_congestion,Increasing Congestion,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,823.2,16.8,36.7,0,Predictive Clear
+2,increasing_congestion,Increasing Congestion,shortest_distance,Shortest Distance,762.37,1777.77,1866.66,88.89,1.5,0,Low
+2,increasing_congestion,Increasing Congestion,current_traffic,Current Traffic,762.37,1777.77,1813.33,35.56,1.5,0,Low
+2,increasing_congestion,Increasing Congestion,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,840.0,0.0,36.0,0,Predictive Clear
+3,increasing_congestion,Increasing Congestion,shortest_distance,Shortest Distance,762.37,1777.77,1903.99,126.22,1.4,0,Low
+3,increasing_congestion,Increasing Congestion,current_traffic,Current Traffic,762.37,1777.77,1849.59,71.82,1.5,0,Low
+3,increasing_congestion,Increasing Congestion,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,856.8,16.8,35.3,0,Predictive Clear
+1,congestion_after_departure,Congestion After Departure,shortest_distance,Shortest Distance,762.37,1777.77,2351.99,574.22,1.2,0,Severe
+1,congestion_after_departure,Congestion After Departure,current_traffic,Current Traffic,762.37,1777.77,2230.03,452.26,1.2,0,Moderate to High
+1,congestion_after_departure,Congestion After Departure,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,823.2,16.8,36.7,1,Predictive Clear
+2,congestion_after_departure,Congestion After Departure,shortest_distance,Shortest Distance,762.37,1777.77,2399.99,622.22,1.1,0,Severe
+2,congestion_after_departure,Congestion After Departure,current_traffic,Current Traffic,762.37,1777.77,2275.55,497.78,1.2,0,Moderate to High
+2,congestion_after_departure,Congestion After Departure,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,840.0,0.0,36.0,1,Predictive Clear
+3,congestion_after_departure,Congestion After Departure,shortest_distance,Shortest Distance,762.37,1777.77,2447.99,670.22,1.1,0,Severe
+3,congestion_after_departure,Congestion After Departure,current_traffic,Current Traffic,762.37,1777.77,2321.06,543.29,1.2,0,Moderate to High
+3,congestion_after_departure,Congestion After Departure,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,856.8,16.8,35.3,1,Predictive Clear
+1,dynamic_congestion,Dynamic Congestion,shortest_distance,Shortest Distance,762.37,1777.77,1829.33,51.56,1.5,0,Low
+1,dynamic_congestion,Dynamic Congestion,current_traffic,Current Traffic,762.37,1777.77,2230.03,452.26,1.2,0,Low
+1,dynamic_congestion,Dynamic Congestion,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,823.2,16.8,36.7,1,Predictive Clear
+2,dynamic_congestion,Dynamic Congestion,shortest_distance,Shortest Distance,762.37,1777.77,1866.66,88.89,1.5,0,Low
+2,dynamic_congestion,Dynamic Congestion,current_traffic,Current Traffic,762.37,1777.77,2275.55,497.78,1.2,0,Low
+2,dynamic_congestion,Dynamic Congestion,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,840.0,0.0,36.0,1,Predictive Clear
+3,dynamic_congestion,Dynamic Congestion,shortest_distance,Shortest Distance,762.37,1777.77,1903.99,126.22,1.4,0,Low
+3,dynamic_congestion,Dynamic Congestion,current_traffic,Current Traffic,762.37,1777.77,2321.06,543.29,1.2,0,Low
+3,dynamic_congestion,Dynamic Congestion,resqroute_predictive,ResQRoute AI (Predictive),8400.0,840.0,856.8,16.8,35.3,1,Predictive Clear

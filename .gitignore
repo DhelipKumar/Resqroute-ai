@@ -1,0 +1,58 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+ENV/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# SUMO / Simulation outputs
+simulation/*.net.xml
+simulation/*.rou.xml
+simulation/*.tr.xml
+simulation/*.sumocfg
+
+# Data & Models
+ml/models/*.pkl
+ml/models/*.json
+ml/models/*.bin
+data/*.csv
+data/*.geojson
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
